@@ -7,6 +7,10 @@ const ShoppingList = ({ cartItems, onRemoveItem, onUpdateQty, deliveryPrice = 19
         ? cartItems.reduce((sum, item) => sum + item.price * item.qty, 0)
         : 0;
 
+    const totalQty = cartItems
+        ? cartItems.reduce((sum, item) => sum + item.qty, 0)
+        : 0;
+
     const grandTotal = totalItemsCost + deliveryPrice;
 
     const fmt = (n) => n.toLocaleString('ru-RU');
@@ -42,7 +46,7 @@ const ShoppingList = ({ cartItems, onRemoveItem, onUpdateQty, deliveryPrice = 19
             </div>
 
             <div className={styles.shopping__sumprod}>
-                <h1>Итого</h1>
+                <h1>Итог</h1>
                 <div className={styles.shopping__sumprod_span}>
                     <span>{fmt(totalItemsCost)}</span>
                     <span>$</span>
@@ -58,7 +62,11 @@ const ShoppingList = ({ cartItems, onRemoveItem, onUpdateQty, deliveryPrice = 19
             </div>
 
             <div className={styles.shopping__total}>
-                <h1>Итог</h1>
+                <div className={styles.shopping__total_count}>
+                    <h1>Итог</h1>
+                    <h2>{'('}{totalQty}{')'}</h2>
+                </div>
+                
                 <div className={styles.shopping__total_span}>
                     <span>{fmt(grandTotal)}</span>
                     <span>$</span>
