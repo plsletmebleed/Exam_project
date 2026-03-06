@@ -1,0 +1,103 @@
+.descrt__content {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    max-width: 1680px;
+    width: 100%;
+    margin-left: 240px;
+    margin-top: 120px;
+    padding: 0 60px;
+    gap: 39px;
+}
+
+.descrt__img {
+    border-radius: 18px;
+    max-width: 323px;
+    width: 100%;
+    max-height: 248px;
+    height: 100%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+.descrt__info {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 30px;
+    width: 100%;
+    max-width: 700px;
+}
+
+.descr_price {
+    width: 100%;
+    max-width: 201px;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+}
+
+.descr_price h1 {
+    font-weight: 400;
+    font-size: 16px;
+    color: #000;
+}
+
+.descr_price_cost {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: fit-content;
+    height: 100%;
+    max-height: 29px;
+    padding: 15px;
+}
+
+.descr_price_cost span {
+    font-weight: 400;
+    font-size: 19px;
+    text-align: right;
+    color: #000;
+}
+.descr_price_cost span:nth-child(2) {
+    color: #9796a1;
+    margin-left: 5px;
+}
+
+.descr_rate {
+    width: 100%;
+    max-width: 201px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.descr_rate h1 {
+    font-weight: 400;
+    font-size: 16px;
+    color: #000;
+}
+
+.descr_rate_cost {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-radius: 136px;
+    width: 100%;
+    max-width: fit-content;
+    height: 100%;
+    max-height: 29px;
+    box-shadow: 0 6px 24px 0 rgba(254, 114, 76, 0.2);
+    background: #fff;
+    padding: 15px;
+}
+
+.descrt__info h2 {
+    font-weight: 400;
+    font-size: 14px;
+    color: #5b5b5e;
+}
